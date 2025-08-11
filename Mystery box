@@ -1,0 +1,11 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Number 1</title>
+</head>
+<body>
+    <h1>You picked number 1 🎉</h1>
+    <p>This is your special link:</p>
+    <a href="https://example.com">Click here</a>
+</body>
+</html>
